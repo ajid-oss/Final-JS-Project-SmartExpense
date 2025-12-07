@@ -1,0 +1,151 @@
+/* Simple responsive styling */
+:root {
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --accent: #003e6b;
+  --green: #00a859;
+  --muted: #666;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Inter, system-ui, Segoe UI, Arial;
+  margin: 0;
+  background: var(--bg);
+  color: #111;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: var(--card);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+.brand {
+  margin: 0;
+  color: var(--accent);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.nav-links a.active,
+.nav-links a:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--accent);
+}
+.container {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+.card {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+}
+.card h3 {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.card p {
+  font-size: 20px;
+  margin: 0;
+}
+.chart-section {
+  margin-top: 18px;
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+}
+.recent {
+  margin-top: 18px;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.list li {
+  background: var(--card);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.form-card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 10px;
+}
+.form-card label {
+  display: block;
+  margin: 8px 0;
+}
+input[type="text"],
+input[type="number"],
+select,
+input[type="date"] {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #e3e6ea;
+}
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+.button-ghost {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+.form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.error {
+  color: #c23;
+}
+.actions {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .actions {
+    right: 12px;
+    bottom: 12px;
+  }
+}

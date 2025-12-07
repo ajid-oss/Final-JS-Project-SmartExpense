@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SmartExpense — Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <nav class="nav">
+      <h1 class="brand">SmartExpense</h1>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Dashboard</a></li>
+        <li><a href="add.html">Add Expense</a></li>
+        <li><a href="reports.html">Reports</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <section class="cards">
+        <div class="card">
+          <h3>Total Expenses</h3>
+          <p id="total-expenses">$0.00</p>
+        </div>
+        <div class="card">
+          <h3>Budget</h3>
+          <p id="budget-amount">$0.00</p>
+        </div>
+        <div class="card">
+          <h3>Remaining</h3>
+          <p id="remaining-amount">$0.00</p>
+        </div>
+      </section>
+
+      <section class="chart-section">
+        <h2>Monthly Summary</h2>
+        <canvas id="summaryChart" width="400" height="150"></canvas>
+      </section>
+
+      <section class="recent">
+        <h2>Recent Transactions</h2>
+        <ul id="recent-list" class="list"></ul>
+      </section>
+
+      <div class="actions">
+        <a class="button" href="add.html">+ Add Expense</a>
+      </div>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
